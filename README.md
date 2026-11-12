@@ -1,5 +1,8 @@
 # MG4 Radio — DAB+ Slideshow Art on Launcher + Auto-Resume
 
+> [!NOTE]
+> **This patch no longer gets new features, only bug fixes.** Its successor is **[MG4Radio](https://github.com/Skittle6938/MG4Radio)**, a full radio app with DAB+ artwork that covers more firmwares. For a fully customisable home screen, see **[MG4Dash](https://github.com/Skittle6938/MG4Dash)**.
+
 Patch for the SAIC MG4 (EH32 LL firmware) head unit that:
 1. Fixes missing **DAB+ station artwork** on the stock launcher home screen.
 2. Adds **automatic radio resume** when the car starts — the radio plays again on its own, without opening the app.
